@@ -2,7 +2,7 @@
 
 [http://hapihq.com/](http://hapihq.com/)
 
-1. [[What's HAPI Project?|#whats-hapi-project]]
+1. [[What's HAPI Project?|whats-hapi-project]]
 2. What problems does it solve?
 
 ### What's HAPI Project?
