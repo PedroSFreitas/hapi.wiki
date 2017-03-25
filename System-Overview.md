@@ -3,8 +3,6 @@
 
 <ul>
 <li><a href="#smart">Smart Module</a></li>
-<ul><li>What's a Smart Module?</li>
-<li>What's Second?</li></ul>
 <li><a href="#dumb">Dumb Module</a></li>
 <li><a href="#systemoverview">System Overview Image</a></li>
 </ul>
